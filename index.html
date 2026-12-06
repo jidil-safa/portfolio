@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jidil Safa P | AI, ML &amp; Cloud Computing Portfolio</title>
+<meta name="description" content="Portfolio of Jidil Safa P, a BCA student at Yenepoya University specializing in Artificial Intelligence, Machine Learning and Cloud Computing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<style>
+:root{
+  --bg:#F6F8FB; --surface:#FFFFFF; --ink:#0F1B2D; --muted:#4B5A70; --line:#D8DFEA; --accent:#1F5FBF; --accent-ink:#FFFFFF; --tag:#E8EFFB;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--bg:#0C1422;--surface:#142033;--ink:#EAF0F9;--muted:#A3B1C6;--line:#26364D;--accent:#6BA3FF;--accent-ink:#0C1422;--tag:#1B2B44;color-scheme:dark}
+}
+:root[data-theme="dark"]{--bg:#0C1422;--surface:#142033;--ink:#EAF0F9;--muted:#A3B1C6;--line:#26364D;--accent:#6BA3FF;--accent-ink:#0C1422;--tag:#1B2B44;color-scheme:dark}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:900px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+.brand{font-weight:800;color:var(--ink);text-decoration:none}
+.links{display:flex;gap:18px;overflow-x:auto;white-space:nowrap}
+.links a{color:var(--muted);text-decoration:none;font-weight:600;font-size:14.5px}
+.links a:hover{color:var(--accent)}
+.hero{padding:72px 0 56px}
+h1{font-size:clamp(2.4rem,7vw,3.9rem);line-height:1.05;letter-spacing:-.03em;margin:0 0 14px;font-weight:800}
+.role{font-size:clamp(1.1rem,2.6vw,1.35rem);color:var(--accent);font-weight:700;margin:0 0 18px}
+.lead{max-width:62ch;color:var(--muted);font-size:1.07rem;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;font-weight:700;text-decoration:none;border:1.5px solid var(--accent);color:var(--accent)}
+.btn.primary{background:var(--accent);color:var(--accent-ink)}
+.btn:hover{filter:brightness(1.08)}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin:34px 0 0;padding:20px 0 0;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.facts b{color:var(--ink)}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:1.65rem;letter-spacing:-.02em;margin:0 0 22px}
+h3{font-size:1.15rem;margin:0}
+p{margin:0 0 12px}
+.proj{display:grid;grid-template-columns:1fr;gap:6px;padding:26px 0;border-bottom:1px solid var(--line)}
+.proj:first-of-type{padding-top:0}
+.proj:last-of-type{border-bottom:0}
+.proj .top{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px}
+.badge{font-weight:800;color:var(--accent);font-size:1.05rem}
+.stack{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px;padding:0;list-style:none}
+.stack li{background:var(--tag);color:var(--ink);padding:3px 10px;border-radius:999px;font-size:.84rem;font-weight:600}
+ul.b{margin:6px 0 0;padding-left:20px;color:var(--muted)}
+ul.b li{margin-bottom:6px}
+ul.b strong{color:var(--ink)}
+.skills{display:grid;grid-template-columns:1fr;gap:0;margin:0}
+.skills div{display:grid;grid-template-columns:200px 1fr;gap:14px;padding:12px 0;border-bottom:1px solid var(--line)}
+.skills dt{font-weight:700}
+.skills dd{margin:0;color:var(--muted)}
+.entry{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.date{color:var(--muted);font-size:.93rem}
+.sub{color:var(--muted);margin:0 0 8px}
+.entry-block{margin-bottom:26px}
+.certs{list-style:none;margin:0;padding:0}
+.certs li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px}
+.certs span{color:var(--muted)}
+.contact p{max-width:58ch;color:var(--muted)}
+footer{padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media (max-width:640px){.skills div{grid-template-columns:1fr;gap:2px}.hero{padding-top:44px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="#top">Jidil Safa P</a>
+      <div class="links">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<div class="wrap">
+  <div class="hero">
+    <h1>Jidil Safa P</h1>
+    <p class="role">AI, Machine Learning &amp; Cloud Computing</p>
+    <p class="lead">I’m a BCA student at Yenepoya University. I build and deploy deep learning, computer vision and RAG-based applications with Python, TensorFlow, FastAPI and Docker, and I’m looking for AI/ML, data science or software development internships.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:jidilsafadil@gmail.com">Email me</a>
+      <a class="btn" href="#projects">View projects</a>
+      <a class="btn" href="https://github.com/jidil-safa" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/jidil-safa-083058371/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="facts">
+      <span><b>98%</b> validation accuracy on Plant Disease Detector</span>
+      <span><b>4</b> academic AI/ML projects</span>
+      <span><b>2</b> Microsoft Azure certifications</span>
+      <span>Based in Kozhikode, Kerala, India</span>
+    </div>
+  </div>
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <article class="proj">
+      <div class="top"><h3>Plant Disease Detector: CNN Classification API</h3><span class="badge">98% validation accuracy</span></div>
+      <ul class="stack"><li>TensorFlow</li><li>MobileNetV2</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li><li>Render</li></ul>
+      <ul class="b">
+        <li>Trained a transfer-learning CNN using <strong>MobileNetV2</strong> on 15 plant disease categories from the PlantVillage dataset.</li>
+        <li>Developed a Docker-containerized <strong>FastAPI</strong> REST API with a <strong>/predict</strong> endpoint that returns disease classification and confidence scores from uploaded leaf images.</li>
+        <li>Implemented automated Docker build validation with <strong>GitHub Actions</strong> and deployed the API on Render.</li>
+      </ul>
+      <!-- Add repository and live demo links here when available -->
+    </article>
+
+    <article class="proj">
+      <div class="top"><h3>DocuChat: AI-Powered Document Q&amp;A</h3></div>
+      <ul class="stack"><li>LangChain</li><li>Gemini API</li><li>ChromaDB</li><li>FastAPI</li><li>Docker</li><li>GitHub Actions</li><li>Render</li></ul>
+      <ul class="b">
+        <li>Developed a <strong>Retrieval-Augmented Generation (RAG)</strong> pipeline that processes uploaded PDFs, generates embeddings and stores them in ChromaDB for document-based question answering.</li>
+        <li>Built a FastAPI backend with document upload and query endpoints, integrating the Gemini API for context-based responses.</li>
+        <li>Implemented Docker containerization, environment-based API key management and GitHub Actions CI/CD, deploying the API on Render.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="top"><h3>Chest X-Ray Anomaly Detection System</h3><span class="badge">AUC 0.70</span></div>
+      <ul class="stack"><li>TensorFlow</li><li>Keras</li><li>Python</li><li>Streamlit</li></ul>
+      <ul class="b">
+        <li>Built a convolutional autoencoder trained on normal chest X-rays to detect anomalies without labeled disease data, achieving an <strong>AUC of 0.70</strong> on held-out test data.</li>
+        <li>Diagnosed an inverted anomaly signal through systematic experimentation and adapted the detection logic accordingly.</li>
+        <li>Deployed a live interactive Streamlit web demo for real-time X-ray upload and classification.</li>
+      </ul>
+    </article>
+
+    <article class="proj">
+      <div class="top"><h3>SignSpeak: Sign Language Recognition &amp; Translation PWA</h3></div>
+      <ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>TensorFlow.js</li><li>Teachable Machine</li></ul>
+      <ul class="b">
+        <li>Built a Progressive Web App that recognizes hand-based sign language gestures in real time via webcam and translates them into coherent English sentences.</li>
+        <li>Trained an image classification model with Google Teachable Machine, deployed client-side via TensorFlow.js, with a custom rule-based NLP module to form grammatically correct sentences.</li>
+        <li>Implemented offline functionality with Service Workers and a Web App Manifest, plus a practice mode with live gesture feedback and locally stored translation history.</li>
+      </ul>
+    </article>
+  </section>
+
+  <section id="skills">
+    <h2>Technical skills</h2>
+    <dl class="skills">
+      <div><dt>Programming languages</dt><dd>Python, SQL, Java, C, C++, JavaScript, HTML/CSS</dd></div>
+      <div><dt>AI &amp; machine learning</dt><dd>Machine Learning Algorithms, Deep Learning (CNNs, Transfer Learning, Autoencoders), Computer Vision, Generative AI, RAG, TensorFlow, Keras, TensorFlow.js, LangChain, Gemini API</dd></div>
+      <div><dt>Data science &amp; databases</dt><dd>Pandas, NumPy, SQL, ChromaDB (vector database)</dd></div>
+      <div><dt>Web &amp; backend</dt><dd>FastAPI, REST APIs, Streamlit, Progressive Web Apps (Service Workers, Web App Manifest)</dd></div>
+      <div><dt>Cloud &amp; DevOps</dt><dd>Microsoft Azure AI Services, Docker, GitHub Actions (CI/CD), Render</dd></div>
+      <div><dt>Tools &amp; platforms</dt><dd>Git/GitHub, Jupyter Notebook, VS Code, Python IDLE, Power BI, Google Antigravity</dd></div>
+      <div><dt>Soft skills</dt><dd>Teamwork, Communication, Problem-Solving, Adaptability, Time Management, Organizational Skills, Analytical Skills, Multitasking, Working Under Pressure</dd></div>
+    </dl>
+  </section>
+
+  <section id="experience">
+    <h2>Experience &amp; professional learning</h2>
+    <div class="entry-block">
+      <div class="entry"><h3>Microsoft Learning Student</h3><span class="date">August 2026 – Present</span></div>
+      <p class="sub">Azure AI Fundamentals (self-paced learning)</p>
+      <ul class="b">
+        <li>Completed the Microsoft Azure <strong>AI-900</strong> and <strong>AI-901</strong> learning paths and passed the exam to earn <strong>Microsoft Certified: Azure AI Fundamentals</strong>, covering AI, machine learning, computer vision, NLP, generative AI and responsible AI.</li>
+        <li>Gained hands-on exposure to Azure AI services through practical labs and applied exercises, building a foundation in cloud-based AI solution development and deployment.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="entry-block">
+      <div class="entry"><h3>Yenepoya University, Mangaluru, India</h3><span class="date">July 2024 – May 2027</span></div>
+      <p class="sub">Bachelor of Computer Applications (BCA): Artificial Intelligence, Machine Learning, Cloud Computing</p>
+      <p><strong>Relevant coursework:</strong> Machine Learning, Data Structures and Algorithms, Database Management (SQL), Cloud Computing, Artificial Intelligence</p>
+    </div>
+    <div class="entry-block">
+      <div class="entry"><h3>GVHSS for Girls Nadakkavu, India</h3><span class="date">2022 – 2024</span></div>
+      <p class="sub">Higher Secondary (Plus Two): Computer Science</p>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <ul class="certs">
+      <li><strong>Microsoft Certified: Azure AI Fundamentals</strong><span>Microsoft</span></li>
+      <li><strong>Microsoft Certified: Azure Fundamentals</strong><span>Microsoft</span></li>
+      <li><strong>Software Development with ChatGPT: Generating Code with AI</strong><span>Coursera</span></li>
+      <li><strong>Operating System Virtualization</strong><span>Illinois Tech</span></li>
+      <li><strong>Collaborate Effectively for Professional Success</strong><span>IBM</span></li>
+      <li><strong>15+ additional courses</strong><span>Coursera</span></li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>I’m open to AI, machine learning, data science and software development internships and entry-level roles. The fastest way to reach me is by email.</p>
+    <div class="btns">
+      <a class="btn primary" href="mailto:jidilsafadil@gmail.com">jidilsafadil@gmail.com</a>
+      <a class="btn" href="https://www.linkedin.com/in/jidil-safa-083058371/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/jidil-safa" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Jidil Safa P · Kozhikode, Kerala, India · <a href="#top">Back to top</a></div>
+</footer>
+</body>
+</html>
